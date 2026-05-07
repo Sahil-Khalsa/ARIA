@@ -1,0 +1,45 @@
+# Environment
+backend/.env
+.env
+*.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+aria-env/
+*-env/
+
+# Patient data
+data/raw/iemr/*.json
+data/fhir/bundles/*.json
+data/synthetic/*.json
+
+# AI hooks only (personal workflow)
+.claude/hooks/
+.codex/
+.codex*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
